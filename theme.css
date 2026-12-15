@@ -1,0 +1,34 @@
+.graph-barre { fill: #1a8f3c; }
+.graph-barre.negatif { fill: #d93025; }
+.graph-texte { fill: #666; font-size: 10px; }
+.graph-axe { stroke: #ccc; stroke-width: 1; }
+.choix-graph { display: flex; gap: 8px; margin-bottom: 10px; }
+.choix-graph button { flex: 1; padding: 8px; font-size: 14px; background: #e6ebe8; color: #333; }
+.choix-graph button.actif { background: #1a8f3c; color: white; }
+
+body.sombre { background: #10151a; color: #e8ecef; color-scheme: dark; }
+body.sombre .entete { background: #0f3d1e; }
+body.sombre .carte { background: #1b2229; box-shadow: none; }
+body.sombre input, body.sombre select { background: #10151a; color: #e8ecef; border-color: #3a4650; }
+body.sombre select option { background: #1b2229; color: #e8ecef; }
+body.sombre label, body.sombre .petit, body.sombre li .detail, body.sombre .stat .nom, body.sombre .stat .sous { color: #9aa7b2; }
+body.sombre .stat { background: #232c34; }
+body.sombre .stat .valeur { color: #4cd07a; }
+body.sombre li { border-bottom-color: #2c363f; }
+body.sombre nav.barre { background: #1b2229; border-top-color: #2c363f; }
+body.sombre nav.barre button { color: #9aa7b2; }
+body.sombre nav.barre button.actif { color: #4cd07a; }
+body.sombre #verrou { background: #10151a; }
+body.sombre .verrou-boite { background: #1b2229; }
+body.sombre .barre-fond { background: #2c363f; }
+body.sombre .barre-rem { background: #4cd07a; }
+body.sombre .avert { color: #f0b45a; }
+body.sombre .alerte { color: #ff6b61; }
+body.sombre .graph-barre { fill: #4cd07a; }
+body.sombre .graph-barre.negatif { fill: #ff6b61; }
+body.sombre .graph-texte { fill: #9aa7b2; }
+body.sombre .graph-axe { stroke: #3a4650; }
+body.sombre .choix-graph button { background: #2c363f; color: #e8ecef; }
+body.sombre .choix-graph button.actif { background: #1a8f3c; color: white; }
+
+/* fin de theme.css */
