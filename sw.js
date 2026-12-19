@@ -12,6 +12,8 @@ const FICHIERS = [
   "./graphique.js",
   "./reglages.js",
   "./pwa.js",
+  "./essai.js",
+  "./securite.js",
   "./cloture.js",
   "./cloture.js",
   "./audit.js",
